@@ -2,9 +2,8 @@ const express = require('express');
 const bodyParser = require('body-parser');
 const jwt = require('jsonwebtoken');
 
-
 const app = express();
-const PORT = 3000;
+const PORT = 4000;
 const SECRET_KEY = 'your_secret_key'; // Replace with a strong random string in production
 
 // Middleware to parse JSON body
